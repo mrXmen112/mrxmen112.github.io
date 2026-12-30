@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nebulox: 3D Illusion Puzzle — xmenstudio</title>
+  <meta name="description" content="Nebulox is an Android 3D optical illusion puzzle game by xmenstudio with 1,000 original levels across 10 chapters, Daily Paradox challenges, Light/Dark modes, and offline core play.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Nebulox",
+    "alternateName": "Nebulox: 3D Illusion Puzzle",
+    "description": "Nebulox is an Android 3D optical illusion puzzle game by xmenstudio with 1,000 original levels across 10 chapters, Daily Paradox challenges, Light/Dark modes, and offline core play.",
+    "operatingSystem": "Android",
+    "applicationCategory": "Game",
+    "genre": "Puzzle",
+    "playMode": "SinglePlayer",
+    "author": {
+      "@type": "Organization",
+      "name": "xmenstudio"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #E2E2E2;
+      --surface: #EAEAEA;
+      --ink: #262626;
+      --muted: #525252;
+      --accent: #E02020;
+      --border: #C4C4C4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101114;
+        --surface: #181A1F;
+        --ink: #F0F0F0;
+        --muted: #B0B3BB;
+        --accent: #E53935;
+        --border: #2C2F36;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 36px 28px;
+      margin-bottom: 20px;
+    }
+    .studio {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .cube {
+      width: 14px;
+      height: 14px;
+      background: var(--accent);
+      border: 1px solid var(--ink);
+      display: inline-block;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .summary {
+      margin: 0 0 22px;
+      font-size: 1.04rem;
+      color: var(--ink);
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 1.5px solid var(--ink);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .btn-primary {
+      background: var(--ink);
+      color: var(--bg);
+    }
+    .btn:hover {
+      border-color: var(--accent);
+    }
+    .faq {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 26px 28px;
+    }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 1.15rem;
+      letter-spacing: 0.02em;
+    }
+    .qa {
+      padding: 12px 0;
+      border-top: 1px solid var(--border);
+    }
+    .qa:first-of-type { border-top: none; padding-top: 0; }
+    .qa h3 {
+      margin: 0 0 4px;
+      font-size: 0.98rem;
+    }
+    .qa p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    footer {
+      max-width: 760px;
+      margin: 18px auto 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+    }
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+    }
+    @media (max-width: 520px) {
+      .hero, .faq { padding: 22px 18px; }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="studio"><span class="cube" aria-hidden="true"></span>xmenstudio</div>
+      <h1>Nebulox: 3D Illusion Puzzle</h1>
+      <p class="summary">Nebulox is an Android 3D optical illusion puzzle game by xmenstudio with 1,000 original levels across 10 chapters, Daily Paradox challenges, Light/Dark modes, and offline core play.</p>
+      <div class="links">
+        <a class="btn btn-primary" href="/nebulox/privacy.html">Privacy Policy</a>
+        <a class="btn" href="/nebulox/terms.html">Terms of Service</a>
+        <a class="btn" href="mailto:wahid1874254@gmail.com">Support Email</a>
+      </div>
+    </section>
+
+    <section class="faq">
+      <h2>Quick FAQ</h2>
+      <div class="qa">
+        <h3>How many levels are in Nebulox?</h3>
+        <p>Nebulox includes 1,000 original pure 3-axis impossible-geometry levels organized across 10 chapters, plus 3 rotating Daily Paradox challenges every day.</p>
+      </div>
+      <div class="qa">
+        <h3>Can I play Nebulox offline?</h3>
+        <p>Yes. All 1,000 core puzzle levels are playable offline with local device save storage and no account required. Internet access is only needed for optional rewarded-ad hints and ads.</p>
+      </div>
+      <div class="qa">
+        <h3>What makes Nebulox challenging?</h3>
+        <p>Every puzzle uses true 3-axis open frames, multi-face wraps (including outer sides and exposed underside planes), perspective-aligned welds, and strict face-normal goal parity where reaching the block on the wrong face will not win.</p>
+      </div>
+      <div class="qa">
+        <h3>Does Nebulox support Light and Dark modes?</h3>
+        <p>Yes. Nebulox includes both a minimalist matte Light theme and a high-contrast Dark mode toggle designed for comfortable long puzzle sessions.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>&copy; 2026 xmenstudio &middot; Android / Google Play</span>
+    <nav>
+      <a href="/nebulox/privacy.html">Privacy</a> &nbsp;&middot;&nbsp;
+      <a href="/nebulox/terms.html">Terms</a> &nbsp;&middot;&nbsp;
+      <a href="/app-ads.txt">app-ads.txt</a> &nbsp;&middot;&nbsp;
+      <a href="mailto:wahid1874254@gmail.com">wahid1874254@gmail.com</a>
+    </nav>
+  </footer>
+</body>
+</html>
